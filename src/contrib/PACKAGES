@@ -5867,6 +5867,17 @@ License: Apache License
 MD5sum: 8d75b3af413e8f1d390343fb4b575e83
 NeedsCompilation: no
 
+Package: Keeper
+Version: 2.3.0
+Depends: DatabaseConnector (>= 7.0.0), R (>= 4.1.0)
+Imports: checkmate, dplyr, SqlRender (>= 1.20.0), english, stringr,
+        jsonlite, httr, yaml
+Suggests: rmarkdown, testthat, knitr, withr, Eunomia, shiny, ellmer,
+        bslib, shinyjs, readr, plotly, pool, R6
+License: Apache License
+MD5sum: e3e4df75887ab1f684aee0d1b3671958
+NeedsCompilation: no
+
 Package: KeppraAngioedema
 Version: 0.1.0
 Depends: R (>= 3.2.2), DatabaseConnector (>= 1.4.0)
