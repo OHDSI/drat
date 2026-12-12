@@ -7677,6 +7677,25 @@ License: Apache License 2.0
 MD5sum: 278ba3df1733d58ddf9fb654836f2248
 NeedsCompilation: no
 
+Package: PatientLevelPrediction
+Version: 6.8.0
+Depends: R (>= 4.1.0)
+Imports: Andromeda (>= 1.0.0), Cyclops (>= 3.0.0), DatabaseConnector
+        (>= 6.0.0), digest, dbplyr (>= 2.4.0), dplyr, FeatureExtraction
+        (>= 3.7.0), Matrix, memuse, methods, parallel, ParallelLogger
+        (>= 2.0.2), pROC, PRROC, rlang, SqlRender (>= 1.18.0), tidyr,
+        utils
+Suggests: BrokenAdaptiveRidge, curl, Eunomia (>= 2.0.0), glmnet,
+        ggplot2, gridExtra, IterativeHardThresholding, knitr, lightgbm
+        (>= 4.2.0), Metrics, mgcv, OhdsiShinyAppBuilder (>= 1.0.0),
+        pkgload, polspline, readr, ResourceSelection,
+        ResultModelManager (>= 0.6.0), reticulate (>= 1.41), rmarkdown,
+        RSQLite, scoring, survival, survminer, testthat, withr, xgboost
+        (> 1.3.2.1)
+License: Apache License 2.0
+MD5sum: 11727cb2c537f8383b1b0b976ee3541f
+NeedsCompilation: no
+
 Package: Phenelope
 Version: 0.1.1
 Depends: R (>= 4.2.0)
