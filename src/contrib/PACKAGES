@@ -8549,6 +8549,18 @@ MD5sum: 26c851d98e54938a6a46e83726a9d913
 NeedsCompilation: no
 
 Package: PheValuator
+Version: 2.2.19
+Depends: R (>= 4.1.1)
+Imports: DatabaseConnector, PatientLevelPrediction (>= 6.0.4),
+        FeatureExtraction (>= 2.1.5), SqlRender (>= 1.5.2), dplyr (>=
+        0.7.8), methods, ParallelLogger, tibble
+Suggests: knitr, rmarkdown, shiny, shinydashboard, DT, htmltools, qpdf,
+        testthat, Eunomia, withr, CohortGenerator
+License: Apache License 2.0
+MD5sum: 982eb0c07da9eaf9045449f47e2f76c0
+NeedsCompilation: no
+
+Package: PheValuator
 Version: 2.2.2
 Depends: R (>= 3.2.2), DatabaseConnector, PatientLevelPrediction (>=
         6.0.4), FeatureExtraction (>= 2.1.5)
